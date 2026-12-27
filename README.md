@@ -14,8 +14,10 @@ Get the newest version from [Releases](https://github.com/devliquid/everyverse-r
 
 **Good to know**
 
+- Your own movies and shows: show it a folder or a drive, and they turn up in the search and in a TV guide with a channel for each folder. It only reads them. Joining a channel in the middle needs VLC, a free video player.
+- Something planned for later is announced only while Everyverse is open.
 - It asks before it looks around on your computer. If you say no, you can add things yourself.
-- It knows shows and the service they belong to. Films, and every other service that has a show, are not in this version yet.
+- On streaming services it knows shows and where they belong. Films, and every other service that has a show, are not in this version yet.
 - Shows open in your browser, on the service's own page. You sign in there as always; Everyverse never asks for a password.
 - It does not know what you watched inside a service. "Still watching" keeps what you opened from Everyverse, with a note of your own.
 - When you search, the name you type and your country go to Everyverse's lookup, which asks TMDB or TVmaze and doesn't write down who wanted to know. Everything else stays on your computer, in `%APPDATA%\Everyverse` or `~/.config/everyverse`.
